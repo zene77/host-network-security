@@ -1,0 +1,6 @@
+# Este proyecto utiliza únicamente la biblioteca estándar de Python (Python >= 3.10).
+# No requiere paquetes externos para ejecutar scripts/audit_host.py.
+
+# Dependencias opcionales de desarrollo / análisis estático (descomentar si se usan):
+# pylint>=3.0.0
+# black>=24.0.0

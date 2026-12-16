@@ -1,0 +1,24 @@
+# Entornos virtuales
+.venv/
+venv/
+my_env/
+env/
+ENV/
+
+# Caché y compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Informes generados localmente (mantener reports/.gitkeep si se desea)
+reports/*.json
+!reports/.gitkeep
+
+# Archivos del sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
